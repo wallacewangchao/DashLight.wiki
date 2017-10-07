@@ -16,3 +16,8 @@ About the laser cut blueprint:
 All the components are made by laser cut. The blue/yellow curves are the cutting-off lines. The black/red curves are the engraving lines. 
 
 About the Painting: 
+The wood cover could be print to black or any other colour by spray paint (such as ), after the laser cut and before assembling. 
+
+About the assembling:
+The glue for plastic is strong enough to connect all the components together. (such as ) 
+You can also use the double side tap.
